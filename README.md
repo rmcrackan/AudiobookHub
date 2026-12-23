@@ -58,6 +58,7 @@ Interfaces for internal Audible API
 * [OSAC](https://github.com/adrifcastr/OSAC): Open Source Audible Converter. Convert audible's proprietary AAX audio files to MP3, AAC/M4B, or FLAC
 * [AAXtoMP3](https://github.com/KrumpetPirate/AAXtoMP3): Convert Audible's .aax filetype to MP3, FLAC, M4A, or OPUS
 * [Audible-CLI](https://github.com/mkb79/audible-cli): A command line interface for the above audible Python API
+* [PoolReads](https://github.com/ispysoftware/poolreads): split audiobooks into short, numbered MP3s for simple MP3 players such as swim headphones. Announces the chapter and part at the start of each one. Free. Open-source. Windows, Mac, and Linux
 
 ## Scripts to make audible's site more usable
 
